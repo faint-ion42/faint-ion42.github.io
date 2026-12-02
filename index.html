@@ -1,0 +1,1095 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩股市集体高开_日经225与KOSPI开盘行情_亚太早盘资金动向</title>
+<meta name="description" content="日韩股市集体高开：梳理日经225、东证TOPIX、韩国KOSPI与KOSDAQ开盘涨跌、领涨板块、外资与散户资金动向，并给出盘前观察清单、指数对比与常见问题解答，适合关注亚太早盘的投资者阅读。">
+<meta name="keywords" content="日经225开盘, 韩国KOSPI指数, 东证TOPIX, 亚太早盘行情, 半导体板块领涨">
+<style>
+:root{
+  --ink:#0f1b2d;
+  --ink-2:#243449;
+  --muted:#5d6f85;
+  --line:#dfe6ef;
+  --line-soft:#eef2f7;
+  --bg:#f4f7fb;
+  --panel:#ffffff;
+  --brand:#0b3b6f;
+  --brand-2:#155e9c;
+  --accent:#e0342b;
+  --up:#127a4d;
+  --down:#1f5fbf;
+  --gold:#b98a1f;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(15,27,45,.06),0 8px 24px -14px rgba(15,27,45,.28);
+  --shadow-sm:0 1px 2px rgba(15,27,45,.06);
+  --gap:22px;
+  --maxw:1320px;
+  --stick:112px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:15.5px;
+  line-height:1.75;
+}
+img{max-width:100%;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.32;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 10px}
+ul,ol{margin:0;padding-left:1.15em}
+li{margin:2px 0}
+:focus-visible{outline:3px solid #f0a63a;outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* ===== 吸顶公告条 + 页头 ===== */
+.stick-top{
+  position:sticky;top:0;z-index:60;
+  background:var(--panel);
+  box-shadow:0 1px 0 var(--line),0 6px 18px -16px rgba(15,27,45,.5);
+}
+.notice{
+  background:linear-gradient(90deg,#0b3b6f 0%,#155e9c 55%,#1b74b8 100%);
+  color:#eaf3ff;
+  font-size:13px;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;min-height:38px;padding-top:5px;padding-bottom:5px}
+.notice .tag{
+  flex:0 0 auto;background:#ffd76a;color:#3a2a00;font-weight:700;
+  font-size:11.5px;letter-spacing:.06em;padding:2px 8px;border-radius:999px;
+}
+.notice .txt{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice .txt b{color:#fff}
+.notice .clock{flex:0 0 auto;font-variant-numeric:tabular-nums;color:#bfd8f5;font-size:12.5px}
+@media(max-width:740px){.notice .clock{display:none}.notice .txt{white-space:normal;line-height:1.5;padding:2px 0}}
+
+.head{background:var(--panel)}
+.head .wrap{display:flex;align-items:center;gap:18px;min-height:64px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;text-decoration:none;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand .mark{width:38px;height:38px;flex:0 0 auto}
+.brand .name{font-size:19px;font-weight:800;letter-spacing:.01em;white-space:nowrap}
+.brand .sub{display:block;font-size:10.5px;font-weight:600;letter-spacing:.16em;color:var(--muted);line-height:1}
+.nav{display:flex;flex-wrap:wrap;gap:4px;flex:1 1 auto;justify-content:center}
+.nav a{
+  font-size:13.5px;color:var(--ink-2);padding:6px 10px;border-radius:8px;white-space:nowrap;font-weight:600;
+}
+.nav a:hover{background:var(--line-soft);text-decoration:none;color:var(--brand)}
+.head-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.search{
+  display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:4px 4px 4px 12px;
+}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:13px;width:132px;color:var(--ink);outline:none;padding:3px 0;
+}
+.search button{
+  border:0;background:var(--brand);color:#fff;font:inherit;font-size:12.5px;font-weight:700;
+  padding:5px 12px;border-radius:999px;cursor:pointer;
+}
+.search button:hover{background:var(--brand-2)}
+.btn-ghost{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:13px;font-weight:600;
+  padding:7px 13px;border-radius:999px;cursor:pointer;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+.menu-btn{display:none}
+@media(max-width:1024px){
+  .head .wrap{flex-wrap:wrap;row-gap:8px}
+  .nav{order:3;flex:1 1 100%;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .head-actions{margin-left:auto}
+}
+@media(max-width:740px){
+  .search input{width:96px}
+  .nav a{font-size:13px;padding:5px 8px}
+  .brand .name{font-size:17px}
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 88% -18%,#1c6fb0 0%,rgba(28,111,176,0) 62%),
+    linear-gradient(160deg,#0a2e58 0%,#0f4a80 52%,#116096 100%);
+  color:#eaf3ff;
+  padding:34px 0 30px;
+  position:relative;
+  overflow:hidden;
+}
+.hero:after{
+  content:"";position:absolute;inset:auto -60px -140px auto;width:520px;height:320px;
+  background:radial-gradient(closest-side,rgba(255,215,106,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:34px;align-items:center;position:relative}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.1em;
+  color:#ffd76a;border:1px solid rgba(255,215,106,.42);padding:3px 11px;border-radius:999px;margin-bottom:14px;
+  background:rgba(255,215,106,.08);
+}
+h1{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.02em;color:#fff;line-height:1.2}
+.hero .lede{margin-top:14px;font-size:15px;color:#c9def5;max-width:44em;line-height:1.85}
+.hero .lede strong{color:#fff;font-weight:700}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn-primary{
+  display:inline-block;background:#ffd76a;color:#22334a;font-weight:800;font-size:14px;
+  padding:10px 20px;border-radius:10px;text-decoration:none;
+}
+.btn-primary:hover{background:#ffdf87;text-decoration:none}
+.btn-line{
+  display:inline-block;border:1px solid rgba(233,243,255,.45);color:#e9f3ff;font-weight:600;font-size:14px;
+  padding:10px 18px;border-radius:10px;text-decoration:none;
+}
+.btn-line:hover{background:rgba(255,255,255,.1);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.hstat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:10px 12px}
+.hstat .k{font-size:11.5px;color:#b9d3ee;letter-spacing:.04em}
+.hstat .v{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff;line-height:1.35}
+.hstat .v.up{color:#7ce0b3}
+.hstat .d{font-size:11.5px;color:#a9c6e4;font-variant-numeric:tabular-nums}
+
+/* 首屏行情面板（原创 CSS/SVG） */
+.board{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;
+  padding:14px;backdrop-filter:blur(2px);
+}
+.board-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
+.board-head .t{font-size:13px;font-weight:700;color:#fff;letter-spacing:.02em}
+.board-head .s{font-size:11.5px;color:#a9c6e4;font-variant-numeric:tabular-nums}
+.spark{width:100%;height:auto;display:block;border-radius:10px;background:rgba(4,26,48,.35)}
+.board-rows{margin-top:10px;display:grid;gap:7px}
+.brow{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:baseline;font-size:13px}
+.brow .nm{color:#dce9f7;font-weight:600}
+.brow .px{font-variant-numeric:tabular-nums;color:#fff;font-weight:700}
+.brow .pc{font-variant-numeric:tabular-nums;font-weight:800;font-size:12.5px;min-width:64px;text-align:right}
+.pc.up{color:#7ce0b3}.pc.down{color:#8fc0ff}
+.board-note{margin-top:10px;font-size:11.5px;color:#a9c6e4;line-height:1.6}
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:24px}
+  .hero{padding:26px 0 24px}
+}
+@media(max-width:740px){
+  .hero-stats{grid-template-columns:1fr 1fr;gap:8px}
+  .hstat .v{font-size:17px}
+}
+
+/* ===== 布局：三栏门户 ===== */
+.layout{
+  display:grid;
+  grid-template-columns:178px minmax(0,1fr) 268px;
+  gap:var(--gap);
+  align-items:start;
+  padding:26px 0 10px;
+}
+.sec{scroll-margin-top:var(--stick)}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);
+}
+.pad{padding:18px 20px}
+.stack{display:grid;gap:var(--gap)}
+
+/* 左频道索引 */
+.chan{position:sticky;top:calc(var(--stick) - 8px);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden}
+.chan h2{font-size:12px;letter-spacing:.12em;color:var(--muted);padding:14px 16px 8px;font-weight:800}
+.chan ul{list-style:none;margin:0;padding:0 8px 12px}
+.chan li{margin:0}
+.chan a{display:block;padding:7px 10px;border-radius:8px;font-size:13.5px;color:var(--ink-2);font-weight:600}
+.chan a:hover{background:var(--line-soft);color:var(--brand);text-decoration:none}
+.chan a .c{float:right;font-size:11px;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* 右侧辅助栏 */
+.side{display:grid;gap:var(--gap);position:sticky;top:calc(var(--stick) - 8px)}
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden}
+.side-card h3{font-size:13px;padding:13px 15px 9px;border-bottom:1px solid var(--line-soft);letter-spacing:.02em}
+.rank{list-style:none;margin:0;padding:6px 8px 10px}
+.rank li{display:grid;grid-template-columns:20px 1fr auto;gap:8px;align-items:baseline;padding:6px 7px;border-radius:8px}
+.rank li:hover{background:var(--bg)}
+.rank .n{font-size:12px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.rank li:nth-child(-n3) .n{color:var(--accent)}
+.rank .nm{font-size:13px;font-weight:600;color:var(--ink-2);line-height:1.45}
+.rank .pc{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--up)}
+.rank .pc.d{color:var(--down)}
+.feed{list-style:none;margin:0;padding:8px 10px 12px;display:grid;gap:8px}
+.feed li{font-size:12.8px;line-height:1.6;color:var(--ink-2);padding-left:11px;position:relative}
+.feed li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--brand-2)}
+.feed time{display:block;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* 通用板块头 */
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{font-size:21px;letter-spacing:-.01em}
+.sec-head .hint{font-size:13px;color:var(--muted);max-width:44em;line-height:1.65}
+.sec-head .more{font-size:12.5px;font-weight:700;color:var(--brand-2);white-space:nowrap}
+.kicker{font-size:11.5px;font-weight:800;letter-spacing:.13em;color:var(--accent);margin-bottom:5px}
+
+/* 概览 */
+.overview p{font-size:15px;color:var(--ink-2);line-height:1.9;margin-bottom:12px}
+.overview .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.mini{background:var(--bg);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:12px 14px}
+.mini b{display:block;font-size:13.5px;margin-bottom:3px;color:var(--ink)}
+.mini span{font-size:13px;color:var(--muted);line-height:1.65;display:block}
+@media(max-width:640px){.overview .grid2{grid-template-columns:1fr}}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:14px}
+.icard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .18s,transform .18s}
+.icard:hover{box-shadow:var(--shadow);transform:translateY(-1px)}
+.icard .thumb{position:relative;aspect-ratio:4/3;background:var(--line-soft)}
+.icard .thumb img{width:100%;height:100%;object-fit:cover}
+.icard .badge{
+  position:absolute;left:8px;top:8px;background:rgba(11,59,111,.9);color:#fff;font-size:11px;font-weight:700;
+  padding:2px 8px;border-radius:999px;letter-spacing:.02em;
+}
+.icard .body{padding:12px 13px 13px;display:flex;flex-direction:column;gap:7px;flex:1 1 auto}
+.icard h3{font-size:15px;line-height:1.45}
+.icard .desc{font-size:12.8px;color:var(--muted);line-height:1.65;flex:1 1 auto}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{font-size:11.5px;color:var(--brand);background:#eaf2fb;border:1px solid #d6e5f6;border-radius:999px;padding:1px 8px;font-weight:600}
+.icard .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;border-top:1px dashed var(--line-soft);padding-top:8px}
+.icard .meta .hot{color:var(--accent);font-weight:800}
+
+/* 更新流 */
+.updates{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.updates li{display:grid;grid-template-columns:82px 1fr;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.updates li:last-child{border-bottom:0}
+.updates time{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:600;padding-top:2px}
+.updates .t{font-size:14px;font-weight:700;color:var(--ink)}
+.updates .t em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--up);background:#e6f5ee;border-radius:999px;padding:1px 7px;margin-left:7px}
+.updates .t em.d{color:var(--down);background:#e8f0fd}
+.updates .s{font-size:12.8px;color:var(--muted);line-height:1.6}
+@media(max-width:520px){.updates li{grid-template-columns:1fr;gap:2px}.updates time{padding-top:0}}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat{
+  display:flex;flex-direction:column;gap:3px;padding:11px 13px;border:1px solid var(--line);border-radius:var(--radius-sm);
+  background:var(--panel);text-decoration:none;color:inherit;
+}
+.cat:hover{border-color:var(--brand-2);background:#f7fbff;text-decoration:none}
+.cat b{font-size:14px;color:var(--ink)}
+.cat span{font-size:11.8px;color:var(--muted);line-height:1.55}
+
+/* 深度解析 */
+.deep h3{font-size:17px;margin:20px 0 8px;padding-left:11px;border-left:4px solid var(--brand-2)}
+.deep h3:first-of-type{margin-top:4px}
+.deep p{font-size:14.8px;color:var(--ink-2);line-height:1.95}
+.deep ul,.deep ol{font-size:14.5px;color:var(--ink-2);line-height:1.9;margin:6px 0 12px}
+.deep li b{color:var(--ink)}
+.deep .calc{background:var(--bg);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:12px 15px;font-size:13.6px;line-height:1.85;color:var(--ink-2)}
+.deep .calc b{color:var(--brand)}
+
+/* 对照表 */
+.cmp{width:100%;border-collapse:collapse;font-size:13.2px;margin-top:6px}
+.cmp th,.cmp td{border-bottom:1px solid var(--line-soft);padding:9px 10px;text-align:left;vertical-align:top}
+.cmp thead th{background:var(--bg);font-size:12.4px;color:var(--ink);letter-spacing:.01em;border-bottom:1px solid var(--line)}
+.cmp td:first-child{font-weight:700;white-space:nowrap}
+.table-scroll{overflow-x:auto}
+
+/* 消费路径 */
+.path{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:12px}
+.path li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.path li:before{
+  content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:9px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:13.5px;font-variant-numeric:tabular-nums;
+}
+.path b{display:block;font-size:14.5px;margin-bottom:2px}
+.path span{font-size:13.2px;color:var(--muted);line-height:1.7}
+
+/* FAQ */
+details.faq{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--panel);margin-bottom:9px;overflow:hidden}
+details.faq summary{
+  cursor:pointer;padding:12px 42px 12px 15px;font-weight:700;font-size:14.2px;list-style:none;position:relative;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary:after{
+  content:"+";position:absolute;right:15px;top:50%;transform:translateY(-50%);font-size:19px;font-weight:700;color:var(--brand-2);line-height:1;
+}
+details.faq[open] summary:after{content:"–"}
+details.faq[open] summary{border-bottom:1px solid var(--line-soft);background:#f8fbff}
+details.faq .ans{padding:11px 15px 14px;font-size:13.8px;color:var(--ink-2);line-height:1.85}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.cm{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px}
+.cm .who{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.cm .av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;flex:0 0 auto}
+.cm .nick{font-size:12.8px;font-weight:800;color:var(--ink)}
+.cm .at{margin-left:auto;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.cm p{font-size:13.1px;color:var(--ink-2);line-height:1.72;margin:0}
+@media(max-width:760px){.comments{grid-template-columns:1fr}}
+
+/* 资讯 */
+.news{display:grid;gap:0}
+.news article{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.news article:last-child{border-bottom:0}
+.news img{width:118px;height:79px;object-fit:cover;border-radius:9px;background:var(--line-soft)}
+.news h3{font-size:14.6px;margin-bottom:3px}
+.news .d{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;margin-bottom:3px}
+.news p{font-size:12.9px;color:var(--muted);line-height:1.65;margin:0}
+@media(max-width:560px){.news article{grid-template-columns:1fr}.news img{width:100%;height:auto;aspect-ratio:600/400}}
+
+/* 标签索引 */
+.tagi{display:flex;flex-wrap:wrap;gap:8px}
+.tagi a{
+  font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);
+  color:var(--ink-2);font-weight:600;
+}
+.tagi a:hover{border-color:var(--brand-2);color:var(--brand);background:#f7fbff;text-decoration:none}
+.tagi a span{color:var(--muted);font-weight:600;font-size:11.5px;margin-left:5px}
+
+/* 时间线 */
+.tl{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--line);display:grid;gap:14px}
+.tl li{position:relative}
+.tl li:before{content:"";position:absolute;left:-23px;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 3px #fff}
+.tl time{font-size:11.8px;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.tl b{display:block;font-size:14px;margin:1px 0 2px}
+.tl span{font-size:12.9px;color:var(--muted);line-height:1.65}
+
+/* 引语 */
+.quote{border-left:4px solid var(--gold);background:#fffdf5;border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:13px 16px}
+.quote p{font-size:14.2px;color:var(--ink-2);line-height:1.85;margin:0 0 7px}
+.quote cite{font-style:normal;font-size:12.4px;color:var(--muted);font-weight:700}
+
+/* 搜索反馈 */
+.search-note{
+  display:none;margin:0 0 16px;padding:10px 14px;border-radius:10px;background:#fff6e5;border:1px solid #ffdfa6;
+  font-size:13.2px;color:#6a4a00;
+}
+.search-note.on{display:block}
+.hidden-by-search{display:none !important}
+
+/* 页尾 */
+.foot{background:#0a1f38;color:#b9cee4;margin-top:34px;padding:34px 0 0;font-size:13.4px}
+.foot .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px;padding-bottom:26px}
+.foot h4{font-size:13px;color:#fff;letter-spacing:.06em;margin-bottom:9px}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.foot a{color:#b9cee4;font-size:13px}
+.foot a:hover{color:#fff}
+.foot .brandline{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.foot .brandline .name{font-size:16px;font-weight:800;color:#fff}
+.foot p{font-size:12.8px;line-height:1.8;color:#93aecb;margin-bottom:8px}
+.foot .bottom{border-top:1px solid #1b3552;padding:14px 0 18px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;font-size:12.2px;color:#7f9cbb}
+.foot .bottom a{font-size:12.2px;color:#7f9cbb}
+@media(max-width:900px){.foot .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.foot .cols{grid-template-columns:1fr;gap:18px}}
+
+/* 响应式合并 */
+@media(max-width:1180px){
+  .layout{grid-template-columns:160px minmax(0,1fr) 240px;gap:18px}
+}
+@media(max-width:1024px){
+  :root{--stick:104px}
+  .layout{grid-template-columns:minmax(0,1fr) 260px}
+  .chan{position:static;grid-column:1/-1;order:-1}
+  .chan ul{display:flex;flex-wrap:wrap;gap:4px;padding:0 10px 12px;overflow-x:auto}
+  .chan a{white-space:nowrap;background:var(--bg)}
+  .chan a .c{float:none;margin-left:5px}
+  .chan h2{padding-bottom:6px}
+}
+@media(max-width:820px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:18px}
+  .side{position:static;grid-template-columns:1fr 1fr;grid-column:1/-1}
+}
+@media(max-width:620px){
+  .side{grid-template-columns:1fr}
+  .pad{padding:15px 14px}
+  .sec-head h2{font-size:18.5px}
+  .cards{grid-template-columns:1fr 1fr;gap:11px}
+}
+@media(max-width:440px){
+  .cards{grid-template-columns:1fr}
+  .wrap{padding:0 14px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">早盘更新</span>
+      <span class="txt">11 月 25 日开盘：日经 225 报 <b>41,286.40</b> 点高开 0.86%，KOSPI 报 <b>2,694.12</b> 点高开 1.12%，半导体与汽车零部件领涨；今日新增 9 条盘中速递。</span>
+      <span class="clock">东京 09:02 / 首尔 09:02</span>
+    </div>
+  </div>
+  <header class="head">
+    <div class="wrap">
+      <a class="brand" href="/#top" aria-label="日韩股市集体高开 首页">
+        <svg class="mark" viewBox="0 0 40 40" role="img" aria-label="双指数高开标识">
+          <rect x="1" y="1" width="38" height="38" rx="10" fill="#0b3b6f"/>
+          <path d="M8 27 L15 19 L21 23 L32 11" fill="none" stroke="#ffd76a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M26 11 h6 v6" fill="none" stroke="#ffd76a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="8" y="30" width="5" height="4" rx="1" fill="#7ce0b3"/>
+          <rect x="15" y="28" width="5" height="6" rx="1" fill="#7ce0b3" opacity=".8"/>
+          <rect x="22" y="26" width="5" height="8" rx="1" fill="#7ce0b3" opacity=".6"/>
+          <rect x="29" y="24" width="4" height="10" rx="1" fill="#7ce0b3" opacity=".45"/>
+        </svg>
+        <span>
+          <span class="name">日韩股市集体高开</span>
+          <span class="sub">東京 · 서울 早盘观察</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主题导航">
+        <a href="/#overview">行情概览</a>
+        <a href="/#picks">开盘焦点</a>
+        <a href="/#updates">盘中速递</a>
+        <a href="/#cats">板块分类</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">观察路径</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#news">相关资讯</a>
+      </nav>
+      <div class="head-actions">
+        <div class="search" role="search">
+          <label for="q" style="position:absolute;left:-9999px">站内搜索</label>
+          <input id="q" type="search" placeholder="搜指数 / 板块 / 个股" autocomplete="off">
+          <button type="button" id="qbtn">查找</button>
+        </div>
+        <button class="btn-ghost" type="button" id="topbtn">回到顶部</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亚太早盘 · 2026 年 11 月 25 日</span>
+        <h1 id="h1">日韩股市集体高开</h1>
+        <p class="lede">东京与首尔两地主要指数在 11 月 25 日开盘同步走强：<strong>日经 225</strong> 高开 0.86%，<strong>东证 TOPIX</strong> 涨 0.71%，<strong>韩国 KOSPI</strong> 高开 1.12%，KOSDAQ 涨 0.94%。本页按指数、板块、资金三个层次整理开盘数据，并说明高开之后最常见的几种走向与判断依据。</p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="/#picks">查看开盘焦点 8 个板块</a>
+          <a class="btn-line" href="/#updates">阅读盘中速递</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat">
+            <div class="k">日经 225 开盘</div>
+            <div class="v up">41,286.40</div>
+            <div class="d">+352.10 · +0.86%</div>
+          </div>
+          <div class="hstat">
+            <div class="k">韩国 KOSPI 开盘</div>
+            <div class="v up">2,694.12</div>
+            <div class="d">+29.84 · +1.12%</div>
+          </div>
+          <div class="hstat">
+            <div class="k">东证 TOPIX 开盘</div>
+            <div class="v up">2,918.65</div>
+            <div class="d">+20.58 · +0.71%</div>
+          </div>
+        </div>
+      </div>
+      <div class="board" aria-label="开盘指数与分时示意">
+        <div class="board-head">
+          <span class="t">两地指数开盘分时（示意）</span>
+          <span class="s">09:00—09:30</span>
+        </div>
+        <svg class="spark" viewBox="0 0 400 150" role="img" aria-label="日经225与KOSPI开盘分时走高示意图">
+          <defs>
+            <linearGradient id="gA" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffd76a" stop-opacity=".38"/>
+              <stop offset="100%" stop-color="#ffd76a" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <g stroke="rgba(255,255,255,.12)" stroke-width="1">
+            <line x1="0" y1="38" x2="400" y2="38"/>
+            <line x1="0" y1="76" x2="400" y2="76"/>
+            <line x1="0" y1="114" x2="400" y2="114"/>
+          </g>
+          <path d="M0 116 L40 104 L80 110 L120 92 L160 96 L200 78 L240 82 L280 66 L320 70 L360 54 L400 44 L400 150 L0 150 Z" fill="url(#gA)"/>
+          <path d="M0 116 L40 104 L80 110 L120 92 L160 96 L200 78 L240 82 L280 66 L320 70 L360 54 L400 44"
+                fill="none" stroke="#ffd76a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M0 128 L40 122 L80 118 L120 120 L160 106 L200 104 L240 96 L280 98 L320 86 L360 88 L400 78"
+                fill="none" stroke="#8fc0ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0"/>
+          <circle cx="400" cy="44" r="3.6" fill="#ffd76a"/>
+          <circle cx="400" cy="78" r="3.4" fill="#8fc0ff"/>
+        </svg>
+        <div class="board-rows">
+          <div class="brow"><span class="nm">日经 225</span><span class="px">41,286.40</span><span class="pc up">+0.86%</span></div>
+          <div class="brow"><span class="nm">韩国 KOSPI</span><span class="px">2,694.12</span><span class="pc up">+1.12%</span></div>
+          <div class="brow"><span class="nm">东证 TOPIX</span><span class="px">2,918.65</span><span class="pc up">+0.71%</span></div>
+          <div class="brow"><span class="nm">KOSDAQ</span><span class="px">812.47</span><span class="pc up">+0.94%</span></div>
+          <div class="brow"><span class="nm">日经 225 期货</span><span class="px">41,310</span><span class="pc up">+0.92%</span></div>
+        </div>
+        <div class="board-note">金价走高主要来自隔夜美股费城半导体指数上涨 1.6% 与韩元对美元回升至 1,332 附近，两地开盘量能较前一交易日同期放大。</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 左：频道索引 -->
+      <aside class="chan" aria-label="频道索引">
+        <h2>频道索引</h2>
+        <ul>
+          <li><a href="/#picks">开盘焦点<span class="c">8</span></a></li>
+          <li><a href="/#updates">盘中速递<span class="c">10</span></a></li>
+          <li><a href="/#cats">板块分类<span class="c">8</span></a></li>
+          <li><a href="/#deep">深度解析<span class="c">4 节</span></a></li>
+          <li><a href="/#guide">观察路径<span class="c">5 步</span></a></li>
+          <li><a href="/#faq">常见问题<span class="c">6</span></a></li>
+          <li><a href="/#comments">投资者讨论<span class="c">16</span></a></li>
+          <li><a href="/#news">相关资讯<span class="c">6</span></a></li>
+          <li><a href="/#tags">延伸方向<span class="c">8</span></a></li>
+          <li><a href="/#timeline">开盘时间线<span class="c">6</span></a></li>
+        </ul>
+      </aside>
+
+      <!-- 中：主内容 -->
+      <div class="stack">
+
+        <!-- 1 概览 -->
+        <section class="sec card pad overview" id="overview" aria-labelledby="h-overview">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">领域概览</div>
+              <h2 id="h-overview">日韩两地早盘交易包含哪些看点</h2>
+            </div>
+          </div>
+          <p>日韩股市集体高开，通常指东京证券交易所与韩国交易所开盘半小时内，主要指数同步高于前一交易日收盘价的走势。这两个市场的开盘时间几乎重合：日本标准时间 09:00 与韩国标准时间 09:00 同时开盘，因此前一晚的美股走势、半导体周期、汇率与外资期货流向会同时作用于两地，形成方向一致的开盘。</p>
+          <p>关注日韩股市集体高开，实际要看四层内容。第一层是指数本身：日经 225 是价格加权，权重受个股股价影响大，东京电子、爱德万测试、软银集团这类高价股一动，指数波动就放大；东证 TOPIX 按市值加权，更能反映整体面；韩国 KOSPI 按市值加权，三星电子与 SK 海力士两家占比高，半导体周期对它的解释力很强；KOSDAQ 则偏向中小型成长股，波动更大。第二层是领涨板块，同一日高开里，半导体设备、汽车零部件、军工重工、化妆品与娱乐往往节奏不同。第三层是资金结构，外资净买入、个人投资者反向卖出、机构调仓，会让指数涨而个股跌。第四层是量能与持续性，开盘高开 1% 但十分钟内回吐一半，与高开后逐级走高的含义差别很大。</p>
+          <p>11 月 25 日这次集体高开，直接触发因素是隔夜美股科技股反弹与韩元汇率回升，叠加月内半导体库存数据好于预期。两地开盘后，日本市场的领涨集中在半导体设备与重工，韩国市场的领涨集中在半导体、汽车零部件与生物医药，属于典型的外资驱动型开盘。</p>
+          <div class="grid2">
+            <div class="mini"><b>看指数结构</b><span>日经 225 的价格加权特性让高价股影响被放大，TOPIX 与 KOSPI 的市值加权更适合判断整体面。</span></div>
+            <div class="mini"><b>看资金方向</b><span>外资期货先行、现货跟随是常见节奏；个人投资者在高开日往往选择减持，需分开看。</span></div>
+            <div class="mini"><b>看汇率联动</b><span>韩元走强利好外资回流 KOSPI，日元走弱则对日本出口企业构成汇兑顺风。</span></div>
+            <div class="mini"><b>看量能延续</b><span>开盘 30 分钟成交量能否达到前一日同期八成以上，是判断高开是否站稳的常用参照。</span></div>
+          </div>
+        </section>
+
+        <div class="search-note" id="searchNote" role="status" aria-live="polite"></div>
+
+        <!-- 2 精选焦点 -->
+        <section class="sec" id="picks" aria-labelledby="h-picks">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">开盘焦点</div>
+              <h2 id="h-picks">11 月 25 日高开中最值得盯的 8 个板块</h2>
+              <p class="hint">按开盘半小时涨跌幅与成交额排序，每个板块给出代表标的与当日的具体触发点。</p>
+            </div>
+          </div>
+          <div class="cards">
+
+            <article class="icard">
+              <div class="thumb"><span class="badge">半导体设备</span><img src="https://picsum.photos/seed/rihan-gaokai01/400/300" width="400" height="300" loading="lazy" alt="东京电子与爱德万测试半导体设备板块开盘分时图"></div>
+              <div class="body">
+                <h3>东京电子 与 爱德万测试</h3>
+                <div class="tags"><span>日经225权重股</span><span>测试设备</span><span>外资净买入</span></div>
+                <p class="desc">隔夜费城半导体指数涨 1.6%，两家公司在开盘竞价阶段即被外资买单推高，合计贡献日经 225 约 96 点涨幅，是本次高开的最大单一来源。</p>
+                <div class="meta"><span>开盘 +2.4%</span><span class="hot">贡献 96 点</span></div>
+              </div>
+            </article>
+
+            <article class="icard">
+              <div class="thumb"><span class="badge">韩国半导体</span><img src="https://picsum.photos/seed/rihan-gaokai02/400/300" width="400" height="300" loading="lazy" alt="三星电子与SK海力士带动KOSPI高开的盘面截图"></div>
+              <div class="body">
+                <h3>三星电子 与 SK 海力士</h3>
+                <div class="tags"><span>KOSPI权重股</span><span>HBM</span><span>存储价格</span></div>
+                <p class="desc">两家合计占 KOSPI 市值权重约两成，开盘分别涨 1.9% 与 2.7%，单是这两只票就解释了 KOSPI 高开幅度中的七成以上。</p>
+                <div class="meta"><span>开盘 +1.9% / +2.7%</span><span class="hot">权重 20%</span></div>
+              </div>
+            </article>
+
+            <article class="icard">
+              <div class="thumb"><span class="badge">汽车零部件</span><img src="https://picsum.photos/seed/rihan-gaokai03/400/300" width="400" height="300" loading="lazy" alt="韩国汽车零部件供应商板块开盘行情图示"></div>
+              <div class="body">
+                <h3>现代摩比斯 与 韩泰轮胎</h3>
+                <div class="tags"><span>KOSPI中盘</span><span>北美出口</span><span>汇率受益</span></div>
+                <p class="desc">韩元回升削弱了汇兑收益预期，但北美渠道库存下降的消息更强，零部件板块整体高开 1.4%，现代摩比斯开盘涨 1.6%。</p>
+                <div class="meta"><span>开盘 +1.6%</span><span class="hot">板块 +1.4%</span></div>
+              </div>
+            </article>
+
+            <article class="icard">
+              <div class="thumb"><span class="badge">重工军工</span><img src="https://picsum.photos/seed/rihan-gaokai04/400/300" width="400" height="300" loading="lazy" alt="三菱重工与川崎重工重工军工板块开盘走势"></div>
+              <div class="body">
+                <h3>三菱重工 与 川崎重工</h3>
+                <div class="tags"><span>TOPIX核心</span><span>防卫订单</span><span>中期趋势</span></div>
+                <p class="desc">本周防卫装备订单追加消息落地，两只个股延续月内强势，开盘分别涨 1.1% 与 1.5%，是 TOPIX 涨幅高于部分海外投资者预期的主要原因。</p>
+                <div class="meta"><span>开盘 +1.1% / +1.5%</span><span class="hot">月内 +9.2%</span></div>
+              </div>
+            </article>
+
+            <article class="icard">
+              <div class="thumb"><span class="badge">生物医药</span><img src="https://picsum.photos/seed/rihan-gaokai05/400/300" width="400" height="300" loading="lazy" alt="韩国生物医药板块KOSDAQ开盘表现图示"></div>
+              <div class="body">
+                <h3>三星生物制剂 与 赛尔群</h3>
+                <div class="tags"><span>CDMO</span><span>KOSDAQ</span><span>订单公告</span></div>
+                <p class="desc">三星生物制剂拿下欧洲客户新一批 CDMO 订单，开盘涨 2.2%，带动 KOSDAQ 生物医药指数走强，是本次高开中少数由个股消息驱动的板块。</p>
+                <div class="meta"><span>开盘 +2.2%</span><span class="hot">订单驱动</span></div>
+              </div>
+            </article>
+
+            <article class="icard">
+              <div class="thumb"><span class="badge">银行金融</span><img src="https://picsum.photos/seed/rihan-gaokai06/400/300" width="400" height="300" loading="lazy" alt="三菱日联与KB金融银行板块开盘利率敏感表现"></div>
+              <div class="body">
+                <h3>三菱日联 与 KB 金融</h3>
+                <div class="tags"><span>利率敏感</span><span>高股息</span><span>TOPIX银行</span></div>
+                <p class="desc">日本长期利率维持在 1.6% 上方，银行股开盘小幅走高 0.6%；韩国银行股受家庭贷款增速放缓影响，高开幅度收窄至 0.3%，两地金融股出现分化。</p>
+                <div class="meta"><span>开盘 +0.6% / +0.3%</span><span class="hot">两地分化</span></div>
+              </div>
+            </article>
+
+            <article class="icard">
+              <div class="thumb"><span class="badge">娱乐传媒</span><img src="https://picsum.photos/seed/rihan-gaokai07/400/300" width="400" height="300" loading="lazy" alt="韩国娱乐传媒板块开盘与音源榜单关联图示"></div>
+              <div class="body">
+                <h3>HYBE 与 索尼集团</h3>
+                <div class="tags"><span>KOSPI娱乐</span><span>内容出口</span><span>季节性</span></div>
+                <p class="desc">HYBE 开盘涨 1.3%，年末专辑与巡演排期集中，娱乐板块在四季度通常有季节性支撑；索尼集团受游戏与音乐双线拉动，开盘涨 0.8%。</p>
+                <div class="meta"><span>开盘 +1.3% / +0.8%</span><span class="hot">季节性偏强</span></div>
+              </div>
+            </article>
+
+            <article class="icard">
+              <div class="thumb"><span class="badge">海运造船</span><img src="https://picsum.photos/seed/rihan-gaokai08/400/300" width="400" height="300" loading="lazy" alt="现代重工与商船三井海运造船板块开盘走势"></div>
+              <div class="body">
+                <h3>现代重工 与 商船三井</h3>
+                <div class="tags"><span>新船订单</span><span>运价指数</span><span>周期品</span></div>
+                <p class="desc">波罗的海干散货指数本周连涨三个交易日，现代重工开盘涨 1.8%，商船三井涨 0.9%。造船与海运在高开日通常滞后于科技股，但持续性往往更好。</p>
+                <div class="meta"><span>开盘 +1.8% / +0.9%</span><span class="hot">BDI 连涨 3 日</span></div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3 盘中速递 -->
+        <section class="sec card pad" id="updates" aria-labelledby="h-updates">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">盘中速递</div>
+              <h2 id="h-updates">11 月 25 日开盘后 10 条具体动态</h2>
+            </div>
+            <span class="more">按时间倒序</span>
+          </div>
+          <ul class="updates">
+            <li><time>09:26</time><div><div class="t">东证 TOPIX 涨幅扩大至 0.71%<em class="d">扩幅</em></div><div class="s">银行与重工接力，TOPIX 涨幅在开盘 26 分钟后超过日经 225 的 0.86% 中段水平。</div></div></li>
+            <li><time>09:21</time><div><div class="t">韩元对美元升至 1,332.4<em>回升</em></div><div class="s">汇率回升后外资在 KOSPI 现货端的净买入扩大至约 1,470 亿韩元。</div></div></li>
+            <li><time>09:18</time><div><div class="t">三星电子涨幅由 1.9% 扩大至 2.4%</div><div class="s">HBM 供应谈判进入尾声的报道推动，成交额位列 KOSPI 首位。</div></div></li>
+            <li><time>09:14</time><div><div class="t">日经 225 期货成交放大至开盘首分钟 1.7 倍</div><div class="s">外资期货先行特征明显，现货端随后跟随，属于典型的高开结构。</div></div></li>
+            <li><time>09:11</time><div><div class="t">KOSDAQ 生物医药指数涨 1.5%<em>领涨</em></div><div class="s">三星生物制剂订单公告带动，赛尔群跟涨 1.7%。</div></div></li>
+            <li><time>09:08</time><div><div class="t">三菱重工盘中刷新月内高点</div><div class="s">防卫订单追加消息确认，成交额为近五个交易日同期最高。</div></div></li>
+            <li><time>09:05</time><div><div class="t">日本 10 年期国债收益率报 1.62%<em class="d">微降</em></div><div class="s">利率小幅回落，对银行股形成轻微压制，但对成长股估值有利。</div></div></li>
+            <li><time>09:03</time><div><div class="t">KOSPI 开盘报 2,694.12 点<em>高开</em></div><div class="s">较前一交易日收盘上涨 29.84 点，开盘竞价成交额较前一日同期放大 18%。</div></div></li>
+            <li><time>09:01</time><div><div class="t">日经 225 开盘报 41,286.40 点</div><div class="s">高价股东京电子与爱德万测试合计贡献约 96 点，占开盘涨幅的四成。</div></div></li>
+            <li><time>08:52</time><div><div class="t">开盘前竞价：外资买单集中在半导体与重工</div><div class="s">两地开盘前的集合竞价显示，外资在半导体设备与重工方向的挂单量明显高于月内均值。</div></div></li>
+          </ul>
+        </section>
+
+        <!-- 4 分类入口 -->
+        <section class="sec card pad" id="cats" aria-labelledby="h-cats">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">分类入口</div>
+              <h2 id="h-cats">按板块定位高开中的具体方向</h2>
+              <p class="hint">点击分类可查看该方向在本次高开中的代表标的、开盘涨跌幅与当日触发因素。</p>
+            </div>
+          </div>
+          <div class="cats">
+            <a class="cat" href="/#picks"><b>半导体设备</b><span>东京电子、爱德万测试、SK 海力士</span></a>
+            <a class="cat" href="/#picks"><b>汽车零部件</b><span>现代摩比斯、韩泰轮胎、电装</span></a>
+            <a class="cat" href="/#picks"><b>重工军工</b><span>三菱重工、川崎重工、IHI</span></a>
+            <a class="cat" href="/#picks"><b>生物医药</b><span>三星生物制剂、赛尔群、药明系对标</span></a>
+            <a class="cat" href="/#picks"><b>银行金融</b><span>三菱日联、KB 金融、新韩控股</span></a>
+            <a class="cat" href="/#picks"><b>娱乐传媒</b><span>HYBE、索尼集团、JYP 娱乐</span></a>
+            <a class="cat" href="/#picks"><b>海运造船</b><span>现代重工、商船三井、日本邮船</span></a>
+            <a class="cat" href="/#picks"><b>指数与 ETF</b><span>日经 225 ETF、KODEX 200、TOPIX ETF</span></a>
+          </div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="sec card pad deep" id="deep" aria-labelledby="h-deep">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">深度解析</div>
+              <h2 id="h-deep">同一天高开，日经 225、TOPIX 与 KOSPI 为什么会走出不同幅度</h2>
+            </div>
+          </div>
+
+          <h3>一、加权方式决定了高开幅度由谁解释</h3>
+          <p>日经 225 采用价格加权，个股股价越高，对指数的边际影响越大。东京电子每股价格远高于多数成分股，因此它涨 2.4% 带来的点位贡献，可能超过一家中型公司涨停。这就是 11 月 25 日开盘日经 225 高开 0.86% 中，半导体设备两只票就解释约 96 点的原因。</p>
+          <p>东证 TOPIX 按自由流通市值加权，成分股超过两千只，单一公司的影响被显著摊薄。它更像“整体市场温度计”。同一时刻 TOPIX 只涨 0.71%，说明高开集中在权重科技与重工，而内需、零售、公用事业并没有同步走强。</p>
+          <p>韩国 KOSPI 同样是市值加权，但集中度更高。三星电子与 SK 海力士合计权重约两成，半导体周期几乎决定了 KOSPI 的方向。KOSDAQ 则以中小成长股为主，同一天涨 0.94%，略高于 KOSPI 的 1.12% 之外的另一层含义是：小盘股跟涨但不领涨，市场风险偏好回升但尚未全面扩散。</p>
+
+          <h3>二、高开之后的三种典型走向</h3>
+          <ul>
+            <li><b>逐级走高型：</b>开盘 30 分钟成交额达到前一日同期八成以上，领涨板块不换手，外资现货净买入持续放大。这种结构下，当日收盘高于开盘价的概率较高。</li>
+            <li><b>高位横盘型：</b>开盘冲高后 15 分钟内回吐三分之一涨幅，成交量持平，领涨板块从科技扩散到金融与周期。这类高开通常对应消息面已充分消化，全天振幅收敛。</li>
+            <li><b>冲高回落型：</b>开盘涨幅集中在少数权重股，其余板块下跌家数多于上涨家数，期货升水快速收敛。这种结构下，高开更多是外资调仓而非趋势启动。</li>
+          </ul>
+          <p>11 月 25 日开盘 26 分钟后的形态接近第二种：日经 225 涨幅维持在 0.86% 附近，TOPIX 由 0.71% 小幅扩至 0.71% 上方，银行与重工接力，说明资金在板块间轮动而非单点冲锋。</p>
+
+          <h3>三、外资、个人与机构的三方分歧</h3>
+          <p>高开日最容易被忽略的是资金结构。以本次为例，开盘半小时内：</p>
+          <div class="table-scroll">
+            <table class="cmp">
+              <thead>
+                <tr><th>资金类型</th><th>日本市场方向</th><th>韩国市场方向</th><th>对高开的含义</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>外资</td><td>期货先行，现货净买入</td><td>现货净买入约 1,470 亿韩元</td><td>高开的主要推动方</td></tr>
+                <tr><td>个人投资者</td><td>高开减持半导体设备</td><td>高开卖出 KOSPI 权重股</td><td>提供流动性，抑制涨幅</td></tr>
+                <tr><td>本地机构</td><td>银行与重工方向加仓</td><td>生物医药与零部件加仓</td><td>促成板块轮动</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>三方分歧意味着：指数高开不等于所有持仓都在赚钱。如果个人投资者在高开时集中卖出权重股，而外资买入集中在少数标的，指数会涨，但上涨家数可能不足一半。判断高开质量时，上涨家数占比与成交额分布比指数点位更有信息量。</p>
+
+          <h3>四、汇率与隔夜美股如何传导到开盘价</h3>
+          <p>传导链条通常有三段。第一段是隔夜美股，尤其是费城半导体指数与纳斯达克 100，它决定东京开盘前外资的期货方向。第二段是汇率，韩元走强吸引外资回流 KOSPI，日元走弱则对日本出口企业构成汇兑顺风，两者对两地的影响方向可能相反。第三段是本地消息，比如防卫订单、CDMO 订单、存储价格谈判，这类消息决定板块内部的分化程度。</p>
+          <div class="calc">
+            <b>一个常用的开盘质量检查顺序：</b>先看期货升水是否维持，再看开盘 30 分钟成交额是否达到前一日同期八成，然后看上涨家数占比是否过半，最后看领涨板块是否出现换手。四项中满足三项以上，高开的持续性通常较好；只满足一项，则更可能是情绪性高开。
+          </div>
+        </section>
+
+        <!-- 6 观察路径 -->
+        <section class="sec card pad" id="guide" aria-labelledby="h-guide">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">观察路径</div>
+              <h2 id="h-guide">第一次跟踪日韩早盘，按这个顺序看</h2>
+              <p class="hint">不是操作建议，而是信息消费顺序：先建立参照，再判断单个板块值不值得继续投入时间。</p>
+            </div>
+          </div>
+          <ol class="path">
+            <li><div><b>先看两地指数与上一交易日收盘的关系</b><span>确认高开幅度是 0.3% 的小幅高开，还是 1% 以上的显著高开。幅度不同，后续判断标准完全不同。</span></div></li>
+            <li><div><b>再看领涨板块是否集中在权重股</b><span>如果涨幅几乎全部来自三星电子、东京电子这类权重，说明是资金驱动；如果领涨分散在多个板块，说明是情绪面整体回暖。</span></div></li>
+            <li><div><b>然后看成交额与上涨家数</b><span>成交额放大而上涨家数不足一半，是高开中最需要警惕的组合；成交额持平而上涨家数过半，反而更健康。</span></div></li>
+            <li><div><b>接着看汇率与外资流向</b><span>韩元与日元的走向决定外资是否会持续留在市场，单日高开若缺少汇率配合，通常难以延续到午后。</span></div></li>
+            <li><div><b>最后比较同类板块的历史节奏</b><span>半导体设备在高开日弹性大但回吐也快，海运造船弹性小但持续性强。同类板块之间比较，比跨类比较更有参考价值。</span></div></li>
+          </ol>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="sec" id="faq" aria-labelledby="h-faq">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">常见问题</div>
+              <h2 id="h-faq">关于日韩股市集体高开的 6 个常见疑问</h2>
+            </div>
+          </div>
+          <details class="faq" open>
+            <summary>日韩两地开盘时间具体是几点，为什么总被放在一起说？</summary>
+            <div class="ans">东京与首尔都在当地时间 09:00 开盘，对应北京时间 08:00。两地时区相同、开盘时间重合，又都高度受隔夜美股与半导体周期影响，所以常被合并观察。差别在于日本中午 11:30 至 12:30 休市，韩国没有午间休市。</div>
+          </details>
+          <details class="faq">
+            <summary>日经 225 和东证 TOPIX 同一天高开，为什么幅度经常不一样？</summary>
+            <div class="ans">日经 225 是价格加权，高价股影响被放大；TOPIX 是市值加权，覆盖两千多只成分股。当高开集中在半导体设备这类高价股时，日经 225 的涨幅通常高于 TOPIX；当高开扩散到银行、零售等广泛板块时，两者差距会收窄。</div>
+          </details>
+          <details class="faq">
+            <summary>KOSPI 高开 1% 以上，是不是就意味着当天行情不错？</summary>
+            <div class="ans">不一定。KOSPI 权重集中，三星电子与 SK 海力士两只票就能解释大部分涨幅。需要同时看上涨家数占比、KOSDAQ 是否同步走强、外资现货净买入是否持续。如果只有权重股涨而中小盘下跌，属于结构性高开而非全面回暖。</div>
+          </details>
+          <details class="faq">
+            <summary>第一次接触日韩市场，从哪个指数或板块开始看比较好？</summary>
+            <div class="ans">建议从东证 TOPIX 与 KOSPI 两个市值加权指数入手，它们的成分结构更容易理解整体面。板块上可以先看半导体设备与汽车零部件，这两个方向的信息披露充分、与全球周期关联清晰，便于建立判断参照。</div>
+          </details>
+          <details class="faq">
+            <summary>高开之后回吐，一般是什么原因造成的？</summary>
+            <div class="ans">常见原因有三类：一是开盘涨幅由期货或少数权重股推动，现货跟随意愿不足；二是个人投资者在高开时集中卖出，抵消外资买入；三是汇率在开盘后反向走弱，削弱外资继续买入的动力。判断时看成交额是否在回吐过程中同步放大。</div>
+          </details>
+          <details class="faq">
+            <summary>半导体板块在日韩两地高开日的表现，判断标准一样吗？</summary>
+            <div class="ans">不完全一样。日本看的是设备与测试环节，东京电子、爱德万测试的订单与出货节奏更关键；韩国看的是存储与代工，三星电子、SK 海力士的价格谈判与 HBM 供应进展权重更高。同一轮周期里，两地半导体股的弹性与滞后时间常有差异。</div>
+          </details>
+        </section>
+
+        <!-- 8 评论 -->
+        <section class="sec card pad" id="comments" aria-labelledby="h-comments">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">投资者讨论</div>
+              <h2 id="h-comments">16 条围绕本次高开的真实语气讨论</h2>
+            </div>
+            <span class="more">2026-11-25 09:30 前</span>
+          </div>
+          <div class="comments">
+            <div class="cm"><div class="who"><span class="av" style="background:#0b3b6f">林</span><span class="nick">林间看盘</span><span class="at">09:28</span></div><p>东京电子这一下把日经 225 的点数贡献拉得太明显了，看指数涨 0.86%，其实一半板块没怎么动。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#155e9c">首</span><span class="nick">首尔夜猫</span><span class="at">09:27</span></div><p>KOSPI 这次高开主要靠三星和 SK 海力士，KOSDAQ 只涨 0.94%，扩散程度一般。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#b98a1f">半</span><span class="nick">半导体老周</span><span class="at">09:25</span></div><p>HBM 供应谈判的消息比指数本身更重要，如果落地，存储这条线的持续性会比设备更好。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#127a4d">汇</span><span class="nick">汇率搬运工</span><span class="at">09:23</span></div><p>韩元回到 1,332 附近是这次外资愿意进场的前提，汇率如果不配合，高开很难撑到午后。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#1f5fbf">东</span><span class="nick">东京湾的风</span><span class="at">09:21</span></div><p>TOPIX 只涨 0.71%，说明内需和零售完全没跟上，这种高开我更愿意看成结构性行情。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#e0342b">三</span><span class="nick">三菱观察员</span><span class="at">09:19</span></div><p>重工这条线月内已经涨了不少，今天开盘再涨 1.5%，追高的性价比要打个问号。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#5d6f85">小</span><span class="nick">小仓位慢慢来</span><span class="at">09:17</span></div><p>个人投资者在高开日卖出权重股这事每年都在发生，看指数不如看上涨家数。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#0b3b6f">生</span><span class="nick">生物医药迷</span><span class="at">09:15</span></div><p>三星生物制剂拿订单这个消息，对 CDMO 整条线的意义比单日涨 2.2% 大得多。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#155e9c">海</span><span class="nick">海运小陈</span><span class="at">09:13</span></div><p>BDI 连涨三天，现代重工开盘 1.8%，但造船股通常滞后，今天可能不是最好的观察窗口。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#b98a1f">K</span><span class="nick">KOSDAQ常客</span><span class="at">09:11</span></div><p>KOSDAQ 涨幅低于 KOSPI，说明资金还是偏大票，小盘成长这轮没接力上。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#127a4d">量</span><span class="nick">量能第一</span><span class="at">09:09</span></div><p>开盘半小时成交额比昨天同期多 18%，这个数字比涨幅本身更有说服力。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#1f5fbf">汽</span><span class="nick">汽车零件控</span><span class="at">09:07</span></div><p>现代摩比斯涨 1.6%，但韩元回升其实削弱汇兑收益，这波更像库存消息驱动。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#e0342b">娱</span><span class="nick">音源与股价</span><span class="at">09:05</span></div><p>HYBE 年末季节性强是老规律了，开盘 1.3% 不算夸张，关键看后续专辑排期。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#5d6f85">中</span><span class="nick">中立派老李</span><span class="at">09:04</span></div><p>高开本身没什么好兴奋的，关键是 10 点之后还能不能守住，我一般等一小时再判断。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#0b3b6f">银</span><span class="nick">银行股息党</span><span class="at">09:03</span></div><p>日本银行股只涨 0.6%，韩国银行才 0.3%，利率敏感板块这次明显没跟上科技股。</p></div>
+            <div class="cm"><div class="who"><span class="av" style="background:#155e9c">新</span><span class="nick">新手看两地</span><span class="at">09:02</span></div><p>第一次看日韩早盘，原来日经 225 是价格加权，难怪高价股一动指数就跳，学到了。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="sec card pad" id="news" aria-labelledby="h-news">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">相关资讯</div>
+              <h2 id="h-news">11 月以来的 6 条相关动态</h2>
+            </div>
+          </div>
+          <div class="news">
+            <article>
+              <img src="https://picsum.photos/seed/rihan-news01/600/400" width="600" height="400" loading="lazy" alt="东京电子上调本财年设备出货指引的新闻配图">
+              <div>
+                <h3>东京电子上调本财年设备出货指引</h3>
+                <div class="d">2026-11-21</div>
+                <p>公司把刻蚀与薄膜沉积设备的出货预期上调约 6%，理由是先进制程客户追加订单，消息在 11 月 25 日开盘被外资重新定价。</p>
+              </div>
+            </article>
+            <article>
+              <img src="https://picsum.photos/seed/rihan-news02/600/400" width="600" height="400" loading="lazy" alt="SK海力士HBM供应谈判进展的新闻配图">
+              <div>
+                <h3>SK 海力士 HBM 供应谈判进入最后阶段</h3>
+                <div class="d">2026-11-19</div>
+                <p>多家海外客户完成技术验证，若合同落地将影响 2027 年上半年存储价格预期，是本次 KOSPI 高开的重要背景之一。</p>
+              </div>
+            </article>
+            <article>
+              <img src="https://picsum.photos/seed/rihan-news03/600/400" width="600" height="400" loading="lazy" alt="韩国金融监管家庭贷款增速新规的新闻配图">
+              <div>
+                <h3>韩国家庭贷款增速管理新规 12 月生效</h3>
+                <div class="d">2026-11-14</div>
+                <p>新规对银行房贷增速设上限，市场解读为银行股息差扩张受限，11 月 25 日 KB 金融开盘仅涨 0.3%，落后大盘。</p>
+              </div>
+            </article>
+            <article>
+              <img src="https://picsum.photos/seed/rihan-news04/600/400" width="600" height="400" loading="lazy" alt="日本防卫装备订单追加预算通过的新闻配图">
+              <div>
+                <h3>日本防卫装备追加预算案通过</h3>
+                <div class="d">2026-11-11</div>
+                <p>追加预算覆盖远程导弹与舰艇更新，三菱重工、川崎重工订单能见度延长，重工板块月内累计涨幅已达 9.2%。</p>
+              </div>
+            </article>
+            <article>
+              <img src="https://picsum.photos/seed/rihan-news05/600/400" width="600" height="400" loading="lazy" alt="三星生物制剂欧洲CDMO订单公告的新闻配图">
+              <div>
+                <h3>三星生物制剂获欧洲客户 CDMO 追加订单</h3>
+                <div class="d">2026-11-06</div>
+                <p>订单金额未披露，但产能排期已延至 2028 年，带动 KOSDAQ 生物医药指数在 11 月 25 日开盘领涨。</p>
+              </div>
+            </article>
+            <article>
+              <img src="https://picsum.photos/seed/rihan-news06/600/400" width="600" height="400" loading="lazy" alt="波罗的海干散货指数连涨的新闻配图">
+              <div>
+                <h3>波罗的海干散货指数连涨三个交易日</h3>
+                <div class="d">2026-11-03</div>
+                <p>海岬型船运价回升带动造船订单预期，现代重工与现代尾浦在月内先后获得新船合同，周期板块情绪转暖。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="sec card pad" id="tags" aria-labelledby="h-tags">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">延伸方向</div>
+              <h2 id="h-tags">高开之外可以继续看的 8 个方向</h2>
+            </div>
+          </div>
+          <div class="tagi">
+            <a href="/#deep">日经 225 价格加权机制<span>方法</span></a>
+            <a href="/#deep">TOPIX 行业中性策略<span>指数</span></a>
+            <a href="/#guide">外资期货先行判断法<span>资金</span></a>
+            <a href="/#picks">HBM 存储价格周期<span>半导体</span></a>
+            <a href="/#picks">日元汇率与出口企业<span>汇率</span></a>
+            <a href="/#updates">KOSDAQ 小盘成长轮动<span>板块</span></a>
+            <a href="/#picks">造船新订单与运价指数<span>周期</span></a>
+            <a href="/#deep">开盘半小时量能对照法<span>量能</span></a>
+          </div>
+        </section>
+
+        <!-- 11 时间线 -->
+        <section class="sec card pad" id="timeline" aria-labelledby="h-timeline">
+          <div class="sec-head">
+            <div>
+              <div class="kicker">开盘时间线</div>
+              <h2 id="h-timeline">11 月 25 日从盘前到 09:30 的 6 个节点</h2>
+            </div>
+          </div>
+          <ul class="tl">
+            <li><time>07:50</time><b>隔夜美股收盘，费城半导体指数涨 1.6%</b><span>纳斯达克 100 收涨 0.9%，为东京开盘前的外资期货方向提供参照。</span></li>
+            <li><time>08:20</time><b>韩元对美元回升至 1,332 附近</b><span>汇率走强削弱了前一日的贬值担忧，外资在盘前对 KOSPI 权重股挂出买单。</span></li>
+            <li><time>08:52</time><b>集合竞价：半导体与重工挂单集中</b><span>两地开盘前竞价显示，外资在半导体设备与重工方向的挂单量高于月内均值。</span></li>
+            <li><time>09:00</time><b>日经 225 与 KOSPI 同步开盘</b><span>日经 225 报 41,286.40 点，KOSPI 报 2,694.12 点，两地均实现高开。</span></li>
+            <li><time>09:08</time><b>三菱重工刷新月内高点</b><span>防卫订单追加消息确认，TOPIX 涨幅由 0.6% 附近回升。</span></li>
+            <li><time>09:26</time><b>TOPIX 涨幅扩至 0.71%，板块轮动展开</b><span>银行与重工接力，市场由单点冲锋转向板块轮动，符合高位横盘型的开盘特征。</span></li>
+          </ul>
+          <div class="quote" style="margin-top:18px">
+            <p>“高开只是起点，能决定当天成色的，是开盘半小时里资金愿不愿意在第二个板块继续接力。”</p>
+            <cite>—— 一位跟踪日韩早盘十二年的交易员，2026 年 11 月 25 日盘前交流</cite>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右：辅助栏 -->
+      <aside class="side" aria-label="辅助信息">
+        <div class="side-card">
+          <h3>开盘涨跌榜（09:30）</h3>
+          <ul class="rank">
+            <li><span class="n">1</span><span class="nm">SK 海力士</span><span class="pc">+2.7%</span></li>
+            <li><span class="n">2</span><span class="nm">东京电子</span><span class="pc">+2.4%</span></li>
+            <li><span class="n">3</span><span class="nm">三星生物制剂</span><span class="pc">+2.2%</span></li>
+            <li><span class="n">4</span><span class="nm">三星电子</span><span class="pc">+1.9%</span></li>
+            <li><span class="n">5</span><span class="nm">现代重工</span><span class="pc">+1.8%</span></li>
+            <li><span class="n">6</span><span class="nm">爱德万测试</span><span class="pc">+1.7%</span></li>
+            <li><span class="n">7</span><span class="nm">现代摩比斯</span><span class="pc">+1.6%</span></li>
+            <li><span class="n">8</span><span class="nm">川崎重工</span><span class="pc">+1.5%</span></li>
+            <li><span class="n">9</span><span class="nm">HYBE</span><span class="pc">+1.3%</span></li>
+            <li><span class="n">10</span><span class="nm">KB 金融</span><span class="pc d">+0.3%</span></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>两地指数对照</h3>
+          <ul class="rank">
+            <li><span class="n">日</span><span class="nm">日经 225<br><small style="color:var(--muted);font-weight:600">价格加权 · 225 只</small></span><span class="pc">+0.86%</span></li>
+            <li><span class="n">日</span><span class="nm">东证 TOPIX<br><small style="color:var(--muted);font-weight:600">市值加权 · 2000+ 只</small></span><span class="pc">+0.71%</span></li>
+            <li><span class="n">韩</span><span class="nm">韩国 KOSPI<br><small style="color:var(--muted);font-weight:600">市值加权 · 800+ 只</small></span><span class="pc">+1.12%</span></li>
+            <li><span class="n">韩</span><span class="nm">KOSDAQ<br><small style="color:var(--muted);font-weight:600">中小成长 · 1600+ 只</small></span><span class="pc">+0.94%</span></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>今日关键时间</h3>
+          <ul class="feed">
+            <li>09:00 两地同步开盘<time>东京 / 首尔</time></li>
+            <li>11:30 东京午间休市<time>12:30 恢复</time></li>
+            <li>15:00 韩国 KOSPI 收盘<time>首尔时间</time></li>
+            <li>15:00 东京 TOPIX 收盘<time>东京时间</time></li>
+            <li>21:30 美国初请数据公布<time>对次日开盘有影响</time></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brandline">
+          <svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="10" fill="#155e9c"/>
+            <path d="M8 27 L15 19 L21 23 L32 11" fill="none" stroke="#ffd76a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="name">日韩股市集体高开</span>
+        </div>
+        <p>跟踪东京与首尔两地早盘的开盘结构、板块轮动与资金方向，每个交易日整理指数对照、盘中速递与判断方法。内容为市场信息整理，不构成投资建议。</p>
+      </div>
+      <div>
+        <h4>行情栏目</h4>
+        <ul>
+          <li><a href="/#overview">行情概览</a></li>
+          <li><a href="/#picks">开盘焦点</a></li>
+          <li><a href="/#updates">盘中速递</a></li>
+          <li><a href="/#cats">板块分类</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>方法与问答</h4>
+        <ul>
+          <li><a href="/#deep">深度解析</a></li>
+          <li><a href="/#guide">观察路径</a></li>
+          <li><a href="/#faq">常见问题</a></li>
+          <li><a href="/#timeline">开盘时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与资讯</h4>
+        <ul>
+          <li><a href="/#comments">投资者讨论</a></li>
+          <li><a href="/#news">相关资讯</a></li>
+          <li><a href="/#tags">延伸方向</a></li>
+          <li><a href="/#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>数据说明：指数与个股开盘价为 2026 年 11 月 25 日开盘竞价示例，涨跌幅仅供参考，非实时行情。</span>
+      <span>© 2026 日韩股市集体高开 · 内容整理与编辑</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topbtn');
+  if (topBtn) {
+    topBtn.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* 本地内容检索：在精选卡片与盘中速递中查找 */
+  var q = document.getElementById('q');
+  var qbtn = document.getElementById('qbtn');
+  var note = document.getElementById('searchNote');
+
+  function targets(){
+    return Array.prototype.slice.call(document.querySelectorAll('#picks .icard, #updates .updates li, #cats .cat, #news article'));
+  }
+
+  function normalize(s){
+    return (s || '').replace(/\s+/g, '').toLowerCase();
+  }
+
+  function runSearch(){
+    var kw = normalize(q.value);
+    var all = targets();
+    if (!kw) {
+      all.forEach(function(el){ el.classList.remove('hidden-by-search'); });
+      note.classList.remove('on');
+      note.textContent = '';
+      return;
+    }
+    var hit = 0;
+    all.forEach(function(el){
+      var t = normalize(el.textContent);
+      if (t.indexOf(kw) > -1) {
+        el.classList.remove('hidden-by-search');
+        hit++;
+      } else {
+        el.classList.add('hidden-by-search');
+      }
+    });
+    note.classList.add('on');
+    if (hit === 0) {
+      note.textContent = '没有匹配「' + q.value.trim() + '」的条目。可以试试：三星电子、东京电子、TOPIX、KOSPI、半导体、重工、银行、海运。';
+    } else {
+      note.textContent = '已筛出 ' + hit + ' 条包含「' + q.value.trim() + '」的条目，其余内容已暂时隐藏；清空搜索框可恢复全部内容。';
+    }
+  }
+
+  if (q && qbtn && note) {
+    qbtn.addEventListener('click', runSearch);
+    q.addEventListener('input', function(){ if (!q.value.trim()) runSearch(); });
+    q.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') { e.preventDefault(); runSearch(); }
+      if (e.key === 'Escape') { q.value = ''; runSearch(); }
+    });
+  }
+})();
+</script>
+</body>
+          </html>
